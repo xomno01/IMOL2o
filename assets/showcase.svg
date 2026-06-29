@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" width="1400" height="760" fill="none" role="img" aria-label="Showcase — bento + aurora UI dựng bằng IMOL2o">
+  <defs>
+    <linearGradient id="scV" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="scP" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e879f9"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="auroraA" cx="30%" cy="30%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.9"/><stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="75%" cy="70%">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.85"/><stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraC" cx="60%" cy="20%">
+      <stop offset="0" stop-color="#e879f9" stop-opacity="0.7"/><stop offset="100%" stop-color="#e879f9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="drop" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="24" stdDeviation="40" flood-color="#8b5cf6" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="winClip"><rect x="40" y="40" width="1320" height="680" rx="18"/></clipPath>
+    <clipPath id="heroClip"><rect x="72" y="120" width="1256" height="150" rx="14"/></clipPath>
+  </defs>
+
+  <rect width="1400" height="760" fill="#0a0a0f"/>
+
+  <!-- Window -->
+  <g filter="url(#drop)">
+    <rect x="40" y="40" width="1320" height="680" rx="18" fill="#0e0e13"/>
+  </g>
+  <rect x="40" y="40" width="1320" height="680" rx="18" stroke="#ffffff" stroke-opacity="0.09" fill="none"/>
+
+  <!-- Chrome bar -->
+  <g>
+    <circle cx="78" cy="70" r="7" fill="#ff5f57"/>
+    <circle cx="102" cy="70" r="7" fill="#febc2e"/>
+    <circle cx="126" cy="70" r="7" fill="#28c840"/>
+    <rect x="520" y="56" width="360" height="28" rx="14" fill="#1b1b22"/>
+    <circle cx="548" cy="70" r="5" fill="none" stroke="#2dd4bf" stroke-width="1.6"/>
+    <text x="572" y="75" font-family="'JetBrains Mono', Consolas, monospace" font-size="14" fill="#9ca3af">imol2o.studio</text>
+  </g>
+  <line x1="40" y1="96" x2="1360" y2="96" stroke="#ffffff" stroke-opacity="0.07"/>
+
+  <g clip-path="url(#winClip)">
+    <!-- HERO BAND -->
+    <g clip-path="url(#heroClip)">
+      <rect x="72" y="120" width="1256" height="150" fill="#0c0c11"/>
+      <ellipse cx="300" cy="160" rx="320" ry="200" fill="url(#auroraA)">
+        <animate attributeName="cx" values="300;500;260;300" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;1;0.6;0.7" dur="9s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="1050" cy="220" rx="340" ry="220" fill="url(#auroraB)">
+        <animate attributeName="cx" values="1050;850;1150;1050" dur="18s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0.95;0.5;0.6" dur="11s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="720" cy="120" rx="280" ry="180" fill="url(#auroraC)">
+        <animate attributeName="cx" values="720;620;820;720" dur="22s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;0.8;0.35;0.4" dur="13s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <text x="104" y="190" font-family="'Segoe UI', system-ui, sans-serif" font-size="46" font-weight="900" fill="#ffffff">Beautiful by default.</text>
+    <text x="106" y="226" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" fill="#d4d4e0">Aurora · bento · kinetic type · 60fps motion — chuẩn 2026.</text>
+    <!-- CTA -->
+    <rect x="1110" y="170" width="180" height="50" rx="25" fill="url(#scV)">
+      <animate attributeName="opacity" values="0.9;1;0.9" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <text x="1200" y="201" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700" fill="#0a0a0f">Khám phá →</text>
+
+    <!-- BENTO ROW 1 -->
+    <!-- Card A: aurora swatch -->
+    <rect x="72" y="290" width="400" height="190" rx="14" fill="#111117" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="92" y="310" width="360" height="96" rx="10" fill="url(#scP)">
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="92" y="440" font-family="'Segoe UI', system-ui, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Aurora UI · OKLCH</text>
+    <text x="92" y="464" font-family="'JetBrains Mono', Consolas, monospace" font-size="13" fill="#8b5cf6">oklch(0.7 0.2 330)</text>
+
+    <!-- Card B: equalizer bar chart -->
+    <rect x="488" y="290" width="400" height="190" rx="14" fill="#111117" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="510" y="324" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" fill="#a1a1aa">Performance budget</text>
+    <g>
+      <rect x="512" y="390" width="44" height="60" rx="6" fill="url(#bar)"><animate attributeName="height" values="60;130;90;150;60" dur="3s" repeatCount="indefinite"/><animate attributeName="y" values="390;320;360;300;390" dur="3s" repeatCount="indefinite"/></rect>
+      <rect x="576" y="350" width="44" height="100" rx="6" fill="url(#bar)"><animate attributeName="height" values="100;50;140;80;100" dur="3s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="y" values="350;400;310;370;350" dur="3s" begin="0.3s" repeatCount="indefinite"/></rect>
+      <rect x="640" y="310" width="44" height="140" rx="6" fill="url(#bar)"><animate attributeName="height" values="140;90;60;120;140" dur="3s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="y" values="310;360;390;330;310" dur="3s" begin="0.6s" repeatCount="indefinite"/></rect>
+      <rect x="704" y="370" width="44" height="80" rx="6" fill="url(#bar)"><animate attributeName="height" values="80;150;110;60;80" dur="3s" begin="0.15s" repeatCount="indefinite"/><animate attributeName="y" values="370;300;340;390;370" dur="3s" begin="0.15s" repeatCount="indefinite"/></rect>
+      <rect x="768" y="330" width="44" height="120" rx="6" fill="url(#bar)"><animate attributeName="height" values="120;70;130;100;120" dur="3s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="y" values="330;380;320;350;330" dur="3s" begin="0.45s" repeatCount="indefinite"/></rect>
+    </g>
+
+    <!-- Card C: lighthouse ring -->
+    <rect x="904" y="290" width="424" height="190" rx="14" fill="#111117" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="926" y="324" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" fill="#a1a1aa">Core Web Vitals</text>
+    <g transform="translate(1010,400)">
+      <circle r="62" fill="none" stroke="#26262e" stroke-width="12"/>
+      <circle r="62" fill="none" stroke="url(#scV)" stroke-width="12" stroke-linecap="round" stroke-dasharray="390" transform="rotate(-90)">
+        <animate attributeName="stroke-dashoffset" values="390;31;31;390" keyTimes="0;0.45;0.85;1" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <text y="6" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="40" font-weight="900" fill="#ffffff">98</text>
+    </g>
+    <text x="1130" y="372" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#d4d4e0">LCP  1.6s</text>
+    <text x="1130" y="404" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#d4d4e0">INP  120ms</text>
+    <text x="1130" y="436" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" fill="#d4d4e0">CLS  0.01</text>
+
+    <!-- BENTO ROW 2 -->
+    <!-- Card D: terminal -->
+    <rect x="72" y="496" width="610" height="194" rx="14" fill="#0b0b10" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="96" cy="522" r="4" fill="#ff5f57"/><circle cx="110" cy="522" r="4" fill="#febc2e"/><circle cx="124" cy="522" r="4" fill="#28c840"/>
+    <text x="150" y="527" font-family="'JetBrains Mono', Consolas, monospace" font-size="12" fill="#6b7280">site.config.ts</text>
+    <g font-family="'JetBrains Mono', Consolas, monospace" font-size="16">
+      <text x="96" y="562"><tspan fill="#c792ea">const</tspan><tspan fill="#e6e4f0"> site = </tspan><tspan fill="#82aaff">createSite</tspan><tspan fill="#e6e4f0">({</tspan></text>
+      <text x="120" y="588"><tspan fill="#f78c6c">design</tspan><tspan fill="#e6e4f0">: </tspan><tspan fill="#c3e88d">'awwwards'</tspan><tspan fill="#e6e4f0">,</tspan></text>
+      <text x="120" y="614"><tspan fill="#f78c6c">stack</tspan><tspan fill="#e6e4f0">: </tspan><tspan fill="#c3e88d">'astro + tailwind v4'</tspan><tspan fill="#e6e4f0">,</tspan></text>
+      <text x="120" y="640"><tspan fill="#f78c6c">motion</tspan><tspan fill="#e6e4f0">: </tspan><tspan fill="#c3e88d">'lenis + gsap'</tspan><tspan fill="#e6e4f0">,</tspan></text>
+      <text x="96" y="666"><tspan fill="#e6e4f0">})</tspan><tspan fill="#22d3ee" font-weight="700"> ▮<animate attributeName="fill-opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>
+    </g>
+
+    <!-- Card E: motion tracks -->
+    <rect x="698" y="496" width="630" height="194" rx="14" fill="#111117" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="720" y="530" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="600" fill="#a1a1aa">Motion — spring easing</text>
+    <g>
+      <line x1="724" y1="572" x2="1300" y2="572" stroke="#26262e" stroke-width="2"/>
+      <circle cy="572" r="8" fill="#8b5cf6"><animate attributeName="cx" values="724;1300;724" keyTimes="0;0.5;1" keySplines="0.5 0 0.1 1;0.5 0 0.1 1" calcMode="spline" dur="4.5s" repeatCount="indefinite"/></circle>
+      <line x1="724" y1="616" x2="1300" y2="616" stroke="#26262e" stroke-width="2"/>
+      <circle cy="616" r="8" fill="#22d3ee"><animate attributeName="cx" values="724;1300;724" keyTimes="0;0.5;1" keySplines="0.34 1.56 0.64 1;0.34 1.56 0.64 1" calcMode="spline" dur="5.2s" begin="0.4s" repeatCount="indefinite"/></circle>
+      <line x1="724" y1="660" x2="1300" y2="660" stroke="#26262e" stroke-width="2"/>
+      <circle cy="660" r="8" fill="#e879f9"><animate attributeName="cx" values="724;1300;724" keyTimes="0;0.5;1" keySplines="0.65 0 0.35 1;0.65 0 0.35 1" calcMode="spline" dur="6s" begin="0.8s" repeatCount="indefinite"/></circle>
+    </g>
+  </g>
+</svg>
